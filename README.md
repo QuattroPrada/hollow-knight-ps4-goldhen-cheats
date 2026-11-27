@@ -2,6 +2,10 @@
 
 GoldHEN cheats and runtime memory patches for **Hollow Knight PS4**.
 
+## Latest release
+
+**v1.0.0** — initial public release. See [CHANGELOG.md](CHANGELOG.md) for details.
+
 ## Compatibility
 
 - **Title ID:** `CUSA13285`
